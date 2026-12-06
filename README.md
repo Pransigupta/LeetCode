@@ -61,6 +61,7 @@
 | [0014-longest-common-prefix](https://github.com/Pransigupta/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/Pransigupta/LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Pransigupta/LeetCode/tree/master/0018-4sum) |
+| [0027-remove-element](https://github.com/Pransigupta/LeetCode/tree/master/0027-remove-element) |
 | [0040-combination-sum-ii](https://github.com/Pransigupta/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/Pransigupta/LeetCode/tree/master/0041-first-missing-positive) |
 | [0066-plus-one](https://github.com/Pransigupta/LeetCode/tree/master/0066-plus-one) |
@@ -174,6 +175,7 @@
 | ------- |
 | [0016-3sum-closest](https://github.com/Pransigupta/LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Pransigupta/LeetCode/tree/master/0018-4sum) |
+| [0027-remove-element](https://github.com/Pransigupta/LeetCode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Pransigupta/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/Pransigupta/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Pransigupta/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
