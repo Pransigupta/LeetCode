@@ -28,6 +28,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Pransigupta/LeetCode/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/Pransigupta/LeetCode/tree/master/0029-divide-two-integers) |
+| [0048-rotate-image](https://github.com/Pransigupta/LeetCode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Pransigupta/LeetCode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Pransigupta/LeetCode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/Pransigupta/LeetCode/tree/master/0171-excel-sheet-column-number) |
@@ -70,6 +71,7 @@
 | [0035-search-insert-position](https://github.com/Pransigupta/LeetCode/tree/master/0035-search-insert-position) |
 | [0040-combination-sum-ii](https://github.com/Pransigupta/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/Pransigupta/LeetCode/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/Pransigupta/LeetCode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Pransigupta/LeetCode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Pransigupta/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Pransigupta/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -406,4 +408,8 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Pransigupta/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Pransigupta/LeetCode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
