@@ -23,6 +23,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Pransigupta/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pransigupta/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Pransigupta/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Pransigupta/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -46,6 +47,7 @@
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Pransigupta/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Pransigupta/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Pransigupta/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Pransigupta/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/Pransigupta/LeetCode/tree/master/3959-check-good-integer) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/Pransigupta/LeetCode/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Dynamic Programming
@@ -263,6 +265,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Pransigupta/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Pransigupta/LeetCode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Pransigupta/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Pransigupta/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/Pransigupta/LeetCode/tree/master/3959-check-good-integer) |
 ## Bit Manipulation
 |  |
