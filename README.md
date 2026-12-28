@@ -56,6 +56,7 @@
 | [0070-climbing-stairs](https://github.com/Pransigupta/LeetCode/tree/master/0070-climbing-stairs) |
 | [0494-target-sum](https://github.com/Pransigupta/LeetCode/tree/master/0494-target-sum) |
 | [0877-stone-game](https://github.com/Pransigupta/LeetCode/tree/master/0877-stone-game) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Pransigupta/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 ## Memoization
 |  |
 | ------- |
@@ -97,6 +98,7 @@
 | [0739-daily-temperatures](https://github.com/Pransigupta/LeetCode/tree/master/0739-daily-temperatures) |
 | [0877-stone-game](https://github.com/Pransigupta/LeetCode/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/Pransigupta/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Pransigupta/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Pransigupta/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Pransigupta/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Pransigupta/LeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -243,6 +245,7 @@
 | [0389-find-the-difference](https://github.com/Pransigupta/LeetCode/tree/master/0389-find-the-difference) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Pransigupta/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/Pransigupta/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Pransigupta/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Pransigupta/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2248-intersection-of-multiple-arrays](https://github.com/Pransigupta/LeetCode/tree/master/2248-intersection-of-multiple-arrays) |
 ## Counting
@@ -327,6 +330,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Pransigupta/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/Pransigupta/LeetCode/tree/master/0035-search-insert-position) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pransigupta/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1235-maximum-profit-in-job-scheduling](https://github.com/Pransigupta/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Pransigupta/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Union-Find
 |  |
