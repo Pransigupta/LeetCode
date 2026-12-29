@@ -34,6 +34,7 @@
 | [0066-plus-one](https://github.com/Pransigupta/LeetCode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Pransigupta/LeetCode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/Pransigupta/LeetCode/tree/master/0171-excel-sheet-column-number) |
+| [0204-count-primes](https://github.com/Pransigupta/LeetCode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Pransigupta/LeetCode/tree/master/0231-power-of-two) |
 | [0371-sum-of-two-integers](https://github.com/Pransigupta/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Pransigupta/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -82,6 +83,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Pransigupta/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0128-longest-consecutive-sequence](https://github.com/Pransigupta/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Pransigupta/LeetCode/tree/master/0136-single-number) |
+| [0204-count-primes](https://github.com/Pransigupta/LeetCode/tree/master/0204-count-primes) |
 | [0219-contains-duplicate-ii](https://github.com/Pransigupta/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/Pransigupta/LeetCode/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/Pransigupta/LeetCode/tree/master/0239-sliding-window-maximum) |
@@ -213,6 +215,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Pransigupta/LeetCode/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Pransigupta/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Pransigupta/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Pransigupta/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -424,4 +427,20 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Pransigupta/LeetCode/tree/master/0048-rotate-image) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pransigupta/LeetCode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pransigupta/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pransigupta/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pransigupta/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
