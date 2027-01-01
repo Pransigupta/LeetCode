@@ -336,6 +336,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Pransigupta/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/Pransigupta/LeetCode/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/Pransigupta/LeetCode/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pransigupta/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Pransigupta/LeetCode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Pransigupta/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -443,4 +444,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Pransigupta/LeetCode/tree/master/0204-count-primes) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Pransigupta/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
